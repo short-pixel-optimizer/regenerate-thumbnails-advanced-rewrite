@@ -601,7 +601,7 @@ class RtaJS
          this.is_stopped = true;
 
          pauseButton.style.display = 'none';
-         resumeButton.style.display = 'inline';
+         resumeButton.style.display = ''; // back to the stylesheet value (inline-flex)
 
          //$('.pause-process .pause').css('display', 'none');
          //$('.pause-process .resume').css('display', 'inline');
@@ -620,7 +620,7 @@ class RtaJS
        else if (this.is_stopped == true)
        {
          this.is_stopped = false;
-         pauseButton.style.display = 'inline';
+         pauseButton.style.display = ''; // back to the stylesheet value (inline-flex)
          resumeButton.style.display = 'none';
 
          //$('.pause-process .pause').css('display', 'inline');
@@ -851,7 +851,7 @@ class RtaJS
      var pauseButton = this.GetButton('pause');
      var resumeButton = this.GetButton('resume');
 
-     pauseButton.style.display = 'inline';
+     pauseButton.style.display = ''; // back to the stylesheet value (inline-flex)
      resumeButton.style.display = 'none';
 
      //$('.pause-process .pause').css('display', 'inline');
