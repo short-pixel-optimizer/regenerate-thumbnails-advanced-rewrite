@@ -199,9 +199,14 @@ section.regenerate button.stop-process, section.regenerate button.pause-process,
   padding: 4px 20px;
   font-size: 14px;
   max-width: 45%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 section.regenerate button.stop-process .dashicons, section.regenerate button.pause-process .dashicons, section.regenerate button.resume-process .dashicons {
-  vertical-align: middle;
+  flex: none;
+  line-height: 1;
 }
 section.regenerate button.pause-process, section.regenerate button.resume-process {
   left: 15px;

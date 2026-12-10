@@ -50,14 +50,13 @@ class Image extends \ReThumbAdvanced\FileSystem\Model\File\FileModel
         if ($filePath === false)
         {
           $filePath = get_attached_file($image_id);
-					if ($filePath === false)
+					if ($filePath === false || strlen($filePath) === 0 || empty($filePath))
 					{
 						RTA()->ajax()->add_status('file_missing', array('name' => basename($image_id), 'image_id' => $image_id) );
             $this->processable_status = self::P_FILE_NOT_EXIST;
 						return false;
 					}
-
-          if (file_is_displayable_image($filePath))
+          elseif (file_is_displayable_image($filePath))
           {
             $this->fixMimeType($image_id);
             $filePath = wp_get_original_image_path($image_id);

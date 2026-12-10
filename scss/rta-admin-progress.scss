@@ -257,9 +257,16 @@ section.regenerate
     padding: 4px 20px;
     font-size: 14px;
     max-width: 45%;
+    // Flex centers the icon and the label on the same axis whatever the font or the WP version
+    // (WP 7.2+ changed the line-height / vertical-align of dashicons inside buttons).
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
 
     .dashicons {
-      vertical-align: middle;
+      flex: none;
+      line-height: 1;
     }
   }
   button.pause-process, button.resume-process

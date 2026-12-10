@@ -3,12 +3,14 @@ namespace ReThumbAdvanced;
 /**
  * Plugin Name: Regenerate Thumbnails Advanced
  * Description: Regenerate thumbnails quickly and easyly, including forced regeneration; very useful when changing a theme or adding new thumbnail sizes.
- * Version: 2.5.0
+ * Version: 2.5.1
  * Author: ShortPixel
  * Author URI: https://shortpixel.com/
  * License: GPLv2 or later
  * GitHub Plugin URI: https://github.com/short-pixel-optimizer/regenerate-thumbnails-advanced-rewrite
  * Text Domain: regenerate-thumbnails-advanced
+ * Requires at least: 4.0
+ * Requires PHP: 5.6
  * Domain Path: /languages
  */
 
@@ -17,7 +19,7 @@ if ( !function_exists( 'add_action' ) ) {
   exit;
 }
 
-define( 'RTA_PLUGIN_VERSION', '2.5.0');
+define( 'RTA_PLUGIN_VERSION', '2.5.1');
 define( 'RTA_PLUGIN_PATH', plugin_dir_path(__FILE__) );
 define( 'RTA_PLUGIN_URL', plugin_dir_url(__FILE__) );
 define( 'RTA_SITE_BASE_URL',  rtrim(get_bloginfo('url'),"/")."/");
